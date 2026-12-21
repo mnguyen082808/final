@@ -16,7 +16,8 @@ function updateParallax() {
 }
 
 
-if (!reduceMotion) {
+// only run the parallax on pages that have the hero banner and mascot (the home page)
+if (heroBanner && mascot && !reduceMotion) {
     window.addEventListener("scroll", updateParallax);
     window.addEventListener("resize", updateParallax);
     updateParallax();

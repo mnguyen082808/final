@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archive | Ohlone Publications</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <!-- nav bar -->
+    <header>
+    <nav class="navbar">
+        <a href="index.html">
+            <img src="images/Adobe%20Express%20-%20file.png" class="nav-logo" alt="Ohlone Publications logo">
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="submissions.html">Submissions</a></li>
+            <li><a href="polling.html">Polling</a></li>
+            <li><a href="archive.html" class="active" aria-current="page">Archive</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <!-- archive -->
+    <main>
+
+        <!-- page title -->
+        <section class="page-hero">
+            <p class="section-kicker">Archive</p>
+            <h1>Past Editions</h1>
+            <p>
+                Browse every edition of <em>The Ohlone Renegade Report</em>.
+                Use the arrows to flip through our covers.
+            </p>
+        </section>
+
+        <!-- slideshow (controlled by js/slideshow.js) -->
+        <section class="content-section">
+            <div class="slideshow" aria-label="Past edition covers">
+
+                <div class="slides">
+                    <figure class="slide-item active">
+                        <img src="images/Vol2Ed3Cover.png" alt="Cover of Volume 2 Edition 3">
+                        <figcaption>
+                            <h2>Volume 2 Edition 3</h2>
+                            <p>Our latest edition, featuring Ohlone's BSU, a STEM update, swim team coverage, and this edition's polling questions.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="slide-item">
+                        <img src="images/Vol2Ed1Cover.png" alt="Cover of Volume 2 Edition 1">
+                        <figcaption>
+                            <h2>Volume 2 Edition 1</h2>
+                            <p>The first edition of Volume 2, kicking off a new year of campus stories.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="slide-item">
+                        <img src="images/Vol1Ed2Cover.png" alt="Cover of Volume 1 Edition 2">
+                        <figcaption>
+                            <h2>Volume 1 Edition 2</h2>
+                            <p>The second edition from our first volume of the Report.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="slide-item">
+                        <img src="images/Vol1Ed1Cover.png" alt="Cover of Volume 1 Edition 1">
+                        <figcaption>
+                            <h2>Volume 1 Edition 1</h2>
+                            <p>Where it all started: the very first edition of The Ohlone Renegade Report.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="slide-controls">
+                    <button type="button" class="slide-button prev" aria-label="Previous edition">&#10094;</button>
+                    <div class="slide-dots"></div>
+                    <button type="button" class="slide-button next" aria-label="Next edition">&#10095;</button>
+                </div>
+
+                <p class="slide-counter" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- request a copy -->
+        <section class="cta-band">
+            <h2>Looking for a full edition?</h2>
+            <p>Email us and we'll send you a copy of any past edition.</p>
+            <a href="mailto:asocpnr@gmail.com?subject=Past%20edition%20request" class="primary-button light-button">Request an Edition</a>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div>
+                <h3>Ohlone Publications</h3>
+                <p>Student-run media for the Ohlone community.</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="submissions.html">Submissions</a></p>
+                <p><a href="archive.html">Archive</a></p>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <p><a href="mailto:asocpnr@gmail.com">asocpnr@gmail.com</a></p>
+                <p><a href="https://www.instagram.com/asoc.publications" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+            </div>
+        </div>
+    </footer>
+</div>
+
+    <!-- back to top button (shown by js/back-to-top.js after scrolling) -->
+    <button type="button" class="back-to-top" aria-label="Back to top">&#8593;</button>
+
+    <script src="js/slideshow.js"></script>
+    <script src="js/back-to-top.js"></script>
+</body>
+</html>

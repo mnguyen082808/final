@@ -21,7 +21,7 @@
         </a>
 
         <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html" class="active" aria-current="page">Home</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="submissions.html">Submissions</a></li>
             <li><a href="polling.html">Polling</a></li>
@@ -44,7 +44,7 @@
                     </p>
 
                     <div class="hero-buttons">
-                        <a href="article.html?issue=volume-2-edition-3" class="primary-button">Read Latest Edition</a>
+                        <a href="archive.html" class="primary-button">Read Latest Edition</a>
                         <a href="archive.html" class="secondary-button">Explore Archive</a>
                     </div>
                 </div>
@@ -102,7 +102,7 @@
                         updates, and stories that matter to the Ohlone community.
                     </p>
                     <!-- changed: added primary-button class so the button is styled -->
-                    <a class="primary-button read-now-button" href="article.html?issue=volume-2-edition-3">
+                    <a class="primary-button read-now-button" href="archive.html">
                         Read Now
                     </a>
                 </div>
@@ -159,10 +159,6 @@
                         <img src="images/Vol2Ed1Cover.png" alt="Vol 2 Ed 1 cover" class="slide">
                     </div>
 
-                    <div class="carousel-card" data-issue="volume-2-edition-4">
-                        <img src="images/Vol2Ed4Cover.png" alt="Vol 2 Ed 4 cover" class="slide">
-                    </div>
-
                 </div>
             </div>
         </section>
@@ -193,7 +189,11 @@
     </footer>
 </div>
 
+    <!-- back to top button (shown by js/back-to-top.js after scrolling) -->
+    <button type="button" class="back-to-top" aria-label="Back to top">&#8593;</button>
+
     <!-- added: parallax effect -->
     <script src="js/script.js"></script>
+    <script src="js/back-to-top.js"></script>
 </body>
 </html>
